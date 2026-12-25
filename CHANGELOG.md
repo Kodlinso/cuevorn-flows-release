@@ -7,7 +7,19 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.18.0-beta.2] - 2026-12-25
+
+### Changed
+- Bumped application (`AppVersion`), MCP default `ServerVersion`, frontend (`package.json`, `currentAppVersion`), and packaging manifests to `0.18.0-beta.2` (keeping strict numeric `0.18.0` for Windows fixed file info).
+
 ### Added
+- **Platform Console, Registration & Notifications:**
+  - Added console backend client, registration gate, release channel updater support (`stable` / `beta`), and auto-updater popup (`internal/platform/console/`, `internal/platform/updater/`).
+  - Added feedback, feature requests, diagnostic log export, feature flags, telemetry heartbeat, and desktop notifications (`internal/platform/notifications/`).
+- **Project Chat Thread Orchestration & Harness UX:**
+  - Added Thread Orchestration v2 with surface-aware options (`cuevorn-options`), hybrid phase sync (`cuevorn-phase`), phase skill triggers, backend & freestyle starters, custom options, auto-loop autopilot, and multi-harness traces.
+  - Added native `agy --output-format stream-json` event parsing, compact thinking/tool activity pills, and folded-by-default thinking traces, tool calls, and recommended options outside chat bubbles.
+  - Shared host `gh` CLI and git global config with isolated agent harnesses.
 - **Computer Agent Workspace (NVIDIA NOCA Integration):**
   - Added `ModeComputer` (`"computer"`, `Ctrl+8`) across `internal/shared/`, `main.go`, `frontend/src/core/mode-rail.ts`, and `frontend/src/modules/computer/`.
   - Added `internal/features/computer/` vertical slice with host pre-flight checks (`noca`, `docker`, `openshell`, `multipass`, OS service manager), OpenShell gateway/router lifecycle, credentials/router/guardrails management, VM/BYOVM/local targets, Native/Lite/Codex sandboxes, `:8000/:8001/:8002` direct controller actions, task runner with HITL approval queue, `noVNC` dashboard viewport, and NOCA host MCP registry sync.
