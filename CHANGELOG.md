@@ -7,6 +7,23 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.18.0-beta.3] - 2026-12-26
+
+### Changed
+- Bumped application (`AppVersion`), MCP default `ServerVersion`, frontend (`package.json`, `currentAppVersion`), packaging manifests, and platform docs to `0.18.0-beta.3` (keeping strict numeric `0.18.0` for Windows fixed file info).
+- Adopted ICM documentation structure, sharded Wave 1 specs, and added docs check scripts.
+- Added project skills, retargeted frontend skill to vanilla TS + Wails, and updated `onlyBuiltDependencies` for esbuild (`pnpm` 10+ compat).
+
+### Added
+- **Desktop Title Bar & App Menu:** Added platform-aware custom title bar and app dropdown menu.
+- **Auth (Client Realm Google Sign-In):** Added Google Sign-In, session sign-out with partial revocation UI sync, and focus-trapped auth dialogs.
+- **Project Thread Chat & ACP CLI:** Added `cuevorn-acp` CLI and terminal PATH wiring, native thread steering and queue controls, thread chat message actions (copy, undo, delete), and `DeleteProjectRoomMessage` / `UndoProjectRoomFromMessage` endpoints.
+- **Caveman Mode:** Added global Caveman Mode toggle and prompt injection with regenerated Wails bindings.
+
+### Fixed
+- Stabilized project thread ordering, skipped auto-reply on thread add, and updated worktree policy.
+- Defaulted `projectId` for `project_browser` MCP tool and fixed Codex thread env/sandbox handling.
+
 ## [0.18.0-beta.2] - 2026-12-25
 
 ### Changed
