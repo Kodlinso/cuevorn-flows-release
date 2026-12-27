@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.18.0-beta.6] - 2026-12-27
+
+### Fixed
+
+- **integrations:** reset profile-scoped state and drop stale loads on profile switch (3f70b98)
+- **integrations:** return non-nil slices and normalize list responses (556d676)
+
 ## [0.18.0-beta.5] - 2026-12-27
 
 ### Fixed
