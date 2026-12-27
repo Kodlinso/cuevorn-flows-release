@@ -7,6 +7,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.18.0-beta.11] - 2026-12-27
+
+### Added
+
+- **procmon:** add cross-platform Process & Task Manager (a2f0aed)
+
+### Fixed
+
+- **procmon:** normalize sampler units, promote purego, and sync bindings (256aab5)
+- **procmon:** normalize CPU percent, use Linux PSS memory, and defer enrichment (4ead6ea)
+
 ## [0.18.0-beta.10] - 2026-12-27
 
 ### Added
