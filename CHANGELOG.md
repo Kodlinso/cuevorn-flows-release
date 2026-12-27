@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.18.0-beta.4] - 2026-12-27
+
+### Added
+
+- **auth:** integrate Cuevorn API, harden client, and enforce 24h offline session guard (5dd2344)
+
 ## [0.18.0-beta.3] - 2026-12-26
 
 ### Changed
