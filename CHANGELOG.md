@@ -7,6 +7,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.18.0-beta.13] - 2026-12-27
+
+### Added
+
+- **console:** support dev env fallback for offline grant public key (56e15d8)
+
+### Fixed
+
+- **console:** harden offline grant against clock rollback and replay (096ab02)
+
 ## [0.18.0-beta.12] - 2026-12-27
 
 ### Added
