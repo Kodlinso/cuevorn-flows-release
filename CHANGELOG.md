@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.18.0-beta.9] - 2026-12-27
+
+### Fixed
+
+- **desktop:** keep window controls clickable above modals and edge resize zones (6164a82)
+- **desktop:** disable native browser context menu in all builds (29e274c)
+
 ## [0.18.0-beta.8] - 2026-12-27
 
 ### Added
