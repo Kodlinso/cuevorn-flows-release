@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.18.0-beta.14] - 2026-12-27
+
+### Added
+
+- **project:** refine game studio roster from Claude-Code-Game-Studios (fbd2f13)
+- **project:** add 17-domain game discovery grill-me protocol and awesome-gamedev-agent-skills policy (708f0c9)
+
 ## [0.18.0-beta.13] - 2026-12-27
 
 ### Added
