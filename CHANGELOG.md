@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.18.0-beta.15] - 2026-12-27
+
+### Added
+
+- **desktop:** wire updater progress, bindings, and remaining console hiding (bc5d8fc)
+- **desktop:** hide Windows console windows and add background task progress UI (c6d811f)
+
 ## [0.18.0-beta.14] - 2026-12-27
 
 ### Added
