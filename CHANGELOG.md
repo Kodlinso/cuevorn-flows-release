@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.18.0-beta.12] - 2026-12-27
+
+### Added
+
+- **agent:** add token economizer with turn-loop hooks and telemetry (2a571c7)
+
 ## [0.18.0-beta.11] - 2026-12-27
 
 ### Added
