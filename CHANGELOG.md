@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.18.0-beta.10] - 2026-12-27
+
+### Added
+
+- **release:** sync desktop releases with platform console (#28) (745370d)
+
 ## [0.18.0-beta.9] - 2026-12-27
 
 ### Fixed
