@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.18.0-beta.7] - 2026-12-27
+
+### Fixed
+
+- **project:** wait for background room goroutines before test TempDir cleanup (1c8b60d)
+
 ## [0.18.0-beta.6] - 2026-12-27
 
 ### Fixed
