@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.18.0-beta.18] - 2026-12-28
+
+### Added
+
+- **mcp:** auto-connect Understand-Anything MCP and add settings/skill (dc82129)
+
 ## [0.18.0-beta.17] - 2026-12-28
 
 ### Added
