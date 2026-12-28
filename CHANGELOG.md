@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.18.0-beta.19] - 2026-12-28
+
+### Fixed
+
+- **linux:** disable WebKitGTK compositing when DMA-BUF is disabled (f7360fe)
+
 ## [0.18.0-beta.18] - 2026-12-28
 
 ### Added
