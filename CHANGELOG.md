@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.18.0-beta.17] - 2026-12-28
+
+### Added
+
+- **agent:** enhance harness accounts, model discovery, autopilot parity, and learning cap (7ad1127)
+
 ## [0.18.0-beta.16] - 2026-12-27
 
 ### Changed
