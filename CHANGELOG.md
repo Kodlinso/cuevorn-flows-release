@@ -7,6 +7,35 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.18.0-beta.21] - 2026-12-29
+
+### Changed
+
+- Release v0.18.0-beta.21
+
+## [0.18.0-beta.20] - 2026-12-29
+
+### Added
+
+- **browser:** add custom Chrome profile directory and Antigravity-style Browser settings UI (f2c421e)
+- **browser:** add External Chrome mode with CDP attach or headed launch (59f3ac7)
+- **browser:** migrate managed browser and automation from playwright-go to go-rod (f8a87ea)
+
+### Changed
+
+- **browser:** shorten default idle reaper TTL to 3m (a05aea5)
+- **browser:** add slim Chromium launch flags to reduce memory and helper processes (1b68f78)
+
+### Fixed
+
+- **settings:** align Browser settings pane with existing Settings UI system (99a56e2)
+- **browser:** prefer installed Google Chrome over generic CHROME_EXECUTABLE env var (d6137bd)
+- **settings:** bind click handler for Browser settings tab (7b0200a)
+- **browser:** keep native viewport in External Chrome and add dedicated Browser settings tab (861a9a9)
+- **browser:** prefer Google Chrome over Chromium when both are installed (0e27b5b)
+- **browser:** enable HiDPI 1080p screencast and vsync-aligned canvas rendering (9a89758)
+- **agent:** enable active per-terminal autopilot controls and loop (a9274c3)
+
 ## [0.18.0-beta.19] - 2026-12-28
 
 ### Fixed
