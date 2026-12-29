@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.18.0-beta.22] - 2026-12-29
+
+### Fixed
+
+- **agent:** resolve Windows CLI PATH and add ConPTY interactive PTY (96fbb96)
+
 ## [0.18.0-beta.21] - 2026-12-29
 
 ### Changed
