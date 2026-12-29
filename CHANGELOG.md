@@ -7,6 +7,19 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.18.0-beta.23] - 2026-12-29
+
+### Added
+
+- **agent:** sync all 17 required skills and support all harness CLIs (463b3b6)
+- **agent:** add hybrid upstream skill sync with bundled fallback (195b90b)
+- **agent:** bundle brand-guidelines, ubiquitous-language, and brainstorming skills (78947ff)
+
+### Fixed
+
+- **agent,project,workflow:** sync persona clearing, preset/roster skill hints, and omp workflow (8fadf30)
+- **agent:** isolate Windows harness profiles and sync bundled required skills (0448fc8)
+
 ## [0.18.0-beta.22] - 2026-12-29
 
 ### Fixed
